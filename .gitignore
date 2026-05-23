@@ -1,0 +1,10 @@
+.venv/
+.venv312/
+.env
+__pycache__/
+.ipynb_checkpoints/
+outputs/
+deeplake/
+storage/
+*.pyc
+.DS_Store
